@@ -12,6 +12,7 @@ fullscreen = 1
 android.api = 29
 android.minapi = 21
 android.ndk = 25b
+android.build_tools = 34.0.0
 android.archs = arm64-v8a, armeabi-v7a
 
 [buildozer]
