@@ -28,6 +28,9 @@ jobs:
         run: |
           pip install --upgrade buildozer cython
 
+      - name: Patch buildozer to skip broken pre-release build-tools versions
+        run: python3 patch_buildozer.py
+
       - name: Cache buildozer global + .buildozer
         uses: actions/cache@v4
         with:
